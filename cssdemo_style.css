@@ -1,10 +1,14 @@
  /* body{
-    display: flex;
+    display: inline;
  } */
 
  h1 {
      color: blue;
      text-align: center;
+ }
+
+ .look h2{
+    font-size: 4vh;
  }
 
 
@@ -19,7 +23,7 @@
      padding: 10px;
      margin: 10px; 
      margin: 20px 20px;
-     display: inline-block;
+    display: inline-block;
  }
 
  .container1{
