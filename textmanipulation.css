@@ -1,0 +1,40 @@
+body{
+    background-image: url("https://images.pexels.com/photos/4991338/pexels-photo-4991338.jpeg?cs=srgb&dl=pexels-kienvirak-4991338.jpg&fm=jpg");
+    background-size: cover;
+}
+
+.text{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.titles{
+    background-color: rgba(255, 255, 0, 0.4);
+    color: white;
+    text-align: center;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 3px green;
+}
+
+.paragraph{
+    background-color: white;
+    text-align: justify;
+    padding: 10px 10px ;
+}
+
+.paragraph-div{
+    height: 200px;
+    width: 25%;
+    display: inline-block;
+}
+
+.trump{
+    display: none;
+    height: 300px;
+}
+
+.image{
+    margin-left: 30px;
+    display: inline-block;
+}
